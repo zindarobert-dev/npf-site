@@ -131,11 +131,19 @@ export default function About() {
         </h2>
         <div style={{ maxWidth: 760 }}>
           <p style={{ fontSize: 16, color: C.gray, lineHeight: 1.8, marginBottom: 20 }}>
-            I served in the U.S. Army as an explosive ordnance disposal technician. EOD is
-            not a job that rewards improvising. You work the checklist, you confirm before
-            you act, and you stay level when the situation doesn't. That's the same
-            temperament I bring to a set of books under pressure. No guessing, and no
-            pretending a number is solid when it isn't.
+            I served in the U.S. Army as an explosive ordnance disposal technician. People
+            hear that and picture checklists. The checklists exist and they matter, but
+            following one exactly was almost never the job. Nearly all of it was
+            improvisation: reading a situation nobody had written down yet, and deciding
+            what to do next with everything on the line. What makes that possible is
+            training deep enough that you can think on your feet without panic making the
+            call for you.
+          </p>
+          <p style={{ fontSize: 16, color: C.gray, lineHeight: 1.8, marginBottom: 20 }}>
+            That's what I carried into this work. Process matters in a set of books, and I
+            run it. But the value shows up the moment a forecast breaks, a lender changes
+            its mind, or a season comes in short and somebody has to stay level and decide.
+            I learned to do that where the stakes were not financial.
           </p>
           <p style={{ fontSize: 16, color: C.gray, lineHeight: 1.8, marginBottom: 20 }}>
             Since then my work has been financial modeling and FP&amp;A, most of it for
@@ -159,6 +167,12 @@ export default function About() {
             county-level market data, and nine owner calculators. All free, all public. I
             built it because the numbers an operator needs to read their own season
             shouldn't sit behind somebody's subscription.
+          </p>
+          <p style={{ fontSize: 16, color: C.gray, lineHeight: 1.8, marginBottom: 20 }}>
+            Outside the work I'm a father of three little girls, I live in Central
+            Wisconsin, and I run ultramarathons for fun. A hundred miles teaches you about
+            the same thing a bad season does. It's long, it hurts in the middle, and
+            finishing belongs to whoever planned for that part.
           </p>
           <p style={{ fontSize: 16, color: C.gray, lineHeight: 1.8, marginBottom: 0 }}>
             And the reason underneath all of it: most people get into hospitality because
