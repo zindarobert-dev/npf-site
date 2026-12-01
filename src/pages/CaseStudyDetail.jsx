@@ -96,13 +96,37 @@ export default function CaseStudyDetail() {
             {cs.approach.map((p, j) => <Paragraph key={j}>{p}</Paragraph>)}
           </Subsection>
 
-          <Subsection heading="The Results">
+          {/* Optional extra beats, e.g. how AI was used on the build. */}
+          {(cs.sections || []).map(({ heading, paragraphs }) => (
+            <Subsection key={heading} heading={heading}>
+              {paragraphs.map((p, j) => <Paragraph key={j}>{p}</Paragraph>)}
+            </Subsection>
+          ))}
+
+          <Subsection heading={cs.resultsHeading || "The Results"}>
             <Paragraph>{cs.results}</Paragraph>
           </Subsection>
+
+          {cs.externalLink && (
+            <a
+              href={cs.externalLink.href}
+              target="_blank"
+              rel="noopener"
+              style={{
+                display: "inline-block",
+                border: `1px solid ${C.border}`, borderRadius: 3,
+                padding: "14px 28px", textDecoration: "none",
+                fontFamily: "'Inter', sans-serif", fontSize: 12, fontWeight: 700,
+                letterSpacing: "0.1em", textTransform: "uppercase", color: C.dark,
+              }}
+            >{cs.externalLink.label} ↗</a>
+          )}
         </article>
       </Section>
 
-      {/* Confidentiality note */}
+      {/* Confidentiality note. Skipped on our own builds, where there is no
+          client whose details could have been omitted. */}
+      {!cs.ownBuild && (
       <Section style={{ borderTop: `1px solid ${C.border}`, paddingTop: 40, paddingBottom: 40 }}>
         <p style={{
           fontFamily: "'Inter', sans-serif", fontSize: 13, color: C.gray,
@@ -112,6 +136,7 @@ export default function CaseStudyDetail() {
           Results shown reflect specific client engagements and are not a guarantee of future outcomes.
         </p>
       </Section>
+      )}
 
       {/* CTA */}
       <Section style={{ borderTop: `1px solid ${C.border}`, textAlign: "center" }}>

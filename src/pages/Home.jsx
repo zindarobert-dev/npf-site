@@ -46,8 +46,8 @@ export default function Home() {
             maxWidth: 580, margin: "0 0 28px 0", fontWeight: 300,
           }}>
             For businesses where the money goes out months before it comes back in.
-            Cash flow services on one side, tax on the other, both run off the same
-            set of books. Nationwide, fully remote.
+            Cash flow on one side, tax on the other, and the AI tools that take the
+            busywork off your desk. Nationwide, fully remote.
           </p>
 
           {/* The "is this me?" test. Says what kind of business this is for
@@ -159,9 +159,140 @@ export default function Home() {
         </div>
       </Section>
 
+      {/* ═══ AI TOOLS ═══ */}
+      <Section style={{ borderTop: `1px solid ${C.border}` }}>
+        <SectionLabel label="AI Tools & Automation" number="03" />
+        <h2 style={{
+          fontFamily: "'Inter', sans-serif", fontSize: "clamp(28px, 4vw, 44px)",
+          fontWeight: 700, lineHeight: 1.15, maxWidth: 720, marginBottom: 20, letterSpacing: "-0.02em",
+        }}>
+          Bring the hospitality back to <span style={{ color: C.accent }}>hospitality</span>.
+        </h2>
+        <p style={{ fontSize: 16, color: C.gray, lineHeight: 1.7, maxWidth: 620, marginBottom: 48 }}>
+          Nobody gets into this work because they love reconciliations. You got into it
+          because you like hosting people. Somewhere along the way the business started
+          asking for spreadsheets, reports, and hours every month you never get back.
+          I build the tools that take that off your desk.
+        </p>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: 16 }}>
+          {[
+            {
+              num: "01",
+              title: "Custom tools and dashboards.",
+              desc: "Forecasting apps, trip and booking trackers, finance command centers. Built around the systems you already run, like QuickBooks and your booking platform, so nothing has to be ripped out.",
+            },
+            {
+              num: "02",
+              title: "Automating the repetitive work.",
+              desc: "Reporting, reconciliations, pulling booking data into the forecast. The work that has to happen every month and does not need you to be the one doing it.",
+            },
+            {
+              num: "03",
+              title: "Practical AI, set up with you.",
+              desc: "Where AI actually earns its place in your week, and how to use it. Set up alongside you, not handed over as a list of suggestions you will never get to.",
+            },
+          ].map(({ num, title, desc }) => (
+            <div key={num} style={{
+              background: C.bgCard, border: `1px solid ${C.border}`,
+              padding: "36px 32px", borderRadius: 3, position: "relative",
+              display: "flex", flexDirection: "column",
+            }}>
+              <span style={{
+                fontFamily: "'Inter', sans-serif", fontSize: 13, fontWeight: 600,
+                color: C.accent, letterSpacing: "0.14em", display: "block", marginBottom: 20,
+              }}>{num}</span>
+              <h3 style={{
+                fontFamily: "'Inter', sans-serif", fontSize: 22, fontWeight: 700,
+                color: C.dark, margin: "0 0 12px 0", letterSpacing: "-0.01em",
+              }}>{title}</h3>
+              <p style={{
+                fontFamily: "'Inter', sans-serif", fontSize: 15, color: C.gray,
+                lineHeight: 1.7, margin: 0,
+              }}>{desc}</p>
+            </div>
+          ))}
+        </div>
+        <p style={{ fontSize: 16, color: C.gray, lineHeight: 1.7, maxWidth: 620, marginTop: 40, marginBottom: 24 }}>
+          I did not learn this from a course. I learned it building real tools, for clients
+          and for my own business. The case studies are the proof.
+        </p>
+        <Link to="/case-studies" style={{
+          color: C.accent, fontFamily: "'Inter', sans-serif", fontSize: 13,
+          letterSpacing: "0.08em", textDecoration: "none", borderBottom: `1px solid ${C.accent}44`,
+          paddingBottom: 2,
+        }}>SEE WHAT I'VE BUILT →</Link>
+      </Section>
+
+      {/* ═══ THE SHOULDER SEASON ═══ */}
+      <Section style={{ borderTop: `1px solid ${C.border}` }}>
+        <SectionLabel label="Free Industry Data" number="04" />
+        <h2 style={{
+          fontFamily: "'Inter', sans-serif", fontSize: "clamp(28px, 4vw, 44px)",
+          fontWeight: 700, lineHeight: 1.15, maxWidth: 760, marginBottom: 20, letterSpacing: "-0.02em",
+        }}>
+          Free industry data from <span style={{ color: C.accent }}>The Shoulder Season</span>.
+        </h2>
+        <p style={{ fontSize: 16, color: C.gray, lineHeight: 1.7, maxWidth: 620, marginBottom: 48 }}>
+          I run a free public data source for the business of tourism. No signup, no
+          subscription, no sales call attached to it. If it helps you read your own
+          season, use it.
+        </p>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: 16 }}>
+          {[
+            {
+              title: "Seasonal Business Conditions Index",
+              desc: "One monthly reading on whether conditions are running with you or against you.",
+              href: "https://theshoulderseason.co/data/conditions",
+            },
+            {
+              title: "The 27-indicator dashboard",
+              desc: "Travel, labor, fuel, lending, and spending indicators in one place, updated as the sources publish.",
+              href: "https://theshoulderseason.co/data/dashboard",
+            },
+            {
+              title: "County market finder",
+              desc: "Screen any county in the country and read the market you actually operate in.",
+              href: "https://theshoulderseason.co/data/market-finder",
+            },
+          ].map(({ title, desc, href }) => (
+            <a
+              key={title}
+              href={href}
+              target="_blank"
+              rel="noopener"
+              style={{
+                background: C.bgCard, border: `1px solid ${C.border}`,
+                padding: "36px 32px", borderRadius: 3, textDecoration: "none",
+                display: "flex", flexDirection: "column",
+              }}
+            >
+              <h3 style={{
+                fontFamily: "'Inter', sans-serif", fontSize: 20, fontWeight: 700,
+                color: C.dark, margin: "0 0 12px 0", letterSpacing: "-0.01em",
+              }}>{title}</h3>
+              <p style={{
+                fontFamily: "'Inter', sans-serif", fontSize: 15, color: C.gray,
+                lineHeight: 1.7, margin: "0 0 20px 0", flex: 1,
+              }}>{desc}</p>
+              <span style={{
+                fontFamily: "'Inter', sans-serif", fontSize: 12, fontWeight: 700,
+                letterSpacing: "0.1em", textTransform: "uppercase", color: C.accent,
+              }}>Open it ↗</span>
+            </a>
+          ))}
+        </div>
+        <p style={{ fontSize: 16, color: C.gray, lineHeight: 1.7, maxWidth: 640, marginTop: 40 }}>
+          There are nine free calculators there too, for off-season runway, line of credit,
+          break-even, staffing, and the other questions that land once the season is over.{" "}
+          <a href="https://theshoulderseason.co/tools" target="_blank" rel="noopener" style={{
+            color: C.accent, textDecoration: "none", borderBottom: `1px solid ${C.accent}44`,
+          }}>Use the calculators ↗</a>
+        </p>
+      </Section>
+
       {/* ═══ THE THREE SEEDS ═══ */}
       <Section style={{ borderTop: `1px solid ${C.border}` }}>
-        <SectionLabel label="The Three Seeds" number="03" />
+        <SectionLabel label="The Three Seeds" number="05" />
         <h2 style={{
           fontFamily: "'Inter', sans-serif", fontSize: "clamp(28px, 4vw, 44px)",
           fontWeight: 700, lineHeight: 1.15, maxWidth: 720, marginBottom: 48, letterSpacing: "-0.02em",
@@ -207,6 +338,15 @@ export default function Home() {
           ))}
         </div>
         <div style={{ marginTop: 56, textAlign: "center" }}>
+          <p style={{
+            fontFamily: "'Inter', sans-serif", fontSize: 17, color: C.dark,
+            fontWeight: 600, margin: "0 0 6px 0",
+          }}>
+            Monthly engagements start at $1,100.
+          </p>
+          <p style={{ fontSize: 14, color: C.gray, margin: "0 0 24px 0" }}>
+            No contracts. Month to month.
+          </p>
           <Link to="/services" style={{
             color: C.accent, fontFamily: "'Inter', sans-serif", fontSize: 13,
             letterSpacing: "0.08em", textDecoration: "none", borderBottom: `1px solid ${C.accent}44`,

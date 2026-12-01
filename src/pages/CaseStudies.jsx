@@ -24,8 +24,8 @@ const industries = [
   },
   {
     name: "Travel & Hospitality",
-    challenges: "Seasonal revenue swings, advance-booking timing gaps, refund and cancellation exposure, complex payment processing.",
-    needs: "Booking-to-service cash flow modeling, refund reserve strategy, and seasonal payroll planning.",
+    challenges: "Seasonal revenue swings, advance-booking timing gaps, refund and cancellation exposure, complex payment processing, and booking data that never reaches the financials.",
+    needs: "Booking-to-service cash flow modeling, refund reserve strategy, seasonal payroll planning, and custom AI-built tools that pull reservation and booking data straight into the forecast.",
   },
   {
     name: "Oil & Gas",
@@ -102,7 +102,7 @@ export default function CaseStudies() {
           fontFamily: "'Inter', sans-serif", fontSize: 20, color: C.gray,
           lineHeight: 1.6, maxWidth: 560, marginBottom: 24, fontWeight: 300, fontStyle: "italic",
         }}>
-          Real engagements. The systems we built, and what changed.
+          Real engagements. The systems and AI-built tools we put in place, and what changed.
         </p>
         <a href="#industries" style={{
           fontFamily: "'Inter', sans-serif", fontSize: 12, fontWeight: 700,

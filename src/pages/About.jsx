@@ -115,6 +115,60 @@ export default function About() {
         </div>
       </Section>
 
+      {/* Background */}
+      {/* TODO [ROBERT] CREDENTIALS. Nothing below claims a licence or
+          designation, because I do not know your status and will not guess.
+          If you hold or are pursuing anything (EA, CPA candidate, PTIN, a
+          degree worth naming), add it here and tell me, so it also goes into
+          the Person schema in index.html. On a tax and finance site this line
+          carries real weight. Do not claim CPA licensure. */}
+      <Section style={{ borderTop: `1px solid ${C.border}` }}>
+        <h2 style={{
+          fontFamily: "'Inter', sans-serif", fontSize: "clamp(24px, 3.5vw, 36px)",
+          fontWeight: 700, lineHeight: 1.15, marginBottom: 24, letterSpacing: "-0.02em",
+        }}>
+          The background.
+        </h2>
+        <div style={{ maxWidth: 760 }}>
+          <p style={{ fontSize: 16, color: C.gray, lineHeight: 1.8, marginBottom: 20 }}>
+            I served in the U.S. Army as an explosive ordnance disposal technician. EOD is
+            not a job that rewards improvising. You work the checklist, you confirm before
+            you act, and you stay level when the situation doesn't. That's the same
+            temperament I bring to a set of books under pressure. No guessing, and no
+            pretending a number is solid when it isn't.
+          </p>
+          <p style={{ fontSize: 16, color: C.gray, lineHeight: 1.8, marginBottom: 20 }}>
+            Since then my work has been financial modeling and FP&amp;A, most of it for
+            seasonal outdoor and tourism operators, along with clients in oil and gas,
+            contracting, and subscription and wellness businesses. Different industries,
+            one underlying question: when does the money actually arrive, and what has to
+            be survived in the stretch before it does.
+          </p>
+          <p style={{ fontSize: 16, color: C.gray, lineHeight: 1.8, marginBottom: 20 }}>
+            I build my clients' finance systems myself. Not a template, and not a referral
+            to a software vendor. Increasingly I build them with AI, which is what lets one
+            person ship a custom forecasting app on an operator's timeline instead of a
+            software company's.
+          </p>
+          <p style={{ fontSize: 16, color: C.gray, lineHeight: 1.8, marginBottom: 20 }}>
+            I'm also the founder of{" "}
+            <a href="https://theshoulderseason.co" target="_blank" rel="noopener" style={{
+              color: C.accent, textDecoration: "none", borderBottom: `1px solid ${C.accent}44`,
+            }}>The Shoulder Season</a>, a free data source for the business of tourism. A
+            seasonal conditions index, a 27-indicator dashboard, a monthly briefing,
+            county-level market data, and nine owner calculators. All free, all public. I
+            built it because the numbers an operator needs to read their own season
+            shouldn't sit behind somebody's subscription.
+          </p>
+          <p style={{ fontSize: 16, color: C.gray, lineHeight: 1.8, marginBottom: 0 }}>
+            And the reason underneath all of it: most people get into hospitality because
+            they love hosting guests. Nobody signs up for the reconciliations, the reports,
+            and the hours that vanish into spreadsheets. My job is to take that part back
+            off your desk so you can get back to the part you actually wanted.
+          </p>
+        </div>
+      </Section>
+
       {/* Principles */}
       <Section style={{ borderTop: `1px solid ${C.border}` }}>
         <h2 style={{

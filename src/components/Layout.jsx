@@ -145,6 +145,15 @@ export default function Layout({ children }) {
                 textDecoration: "none", letterSpacing: "0.05em",
               }}>{label}</Link>
             ))}
+            <a
+              href="https://theshoulderseason.co"
+              target="_blank"
+              rel="noopener"
+              style={{
+                fontFamily: "'Inter', sans-serif", fontSize: 11, color: C.gray,
+                textDecoration: "none", letterSpacing: "0.05em",
+              }}
+            >The Shoulder Season ↗</a>
           </div>
           <span style={{
             fontFamily: "'Inter', sans-serif", fontSize: 11, color: C.gray, letterSpacing: "0.1em",

@@ -176,6 +176,39 @@ export default function SeasonalBusinesses() {
         Once both exist, add a Results section here using the same card style.
       */}
 
+      {/* ═══ 6b. FREE DATA ═══ */}
+      <Section style={{ borderTop: `1px solid ${C.border}` }}>
+        <h2 style={h2}>Free data for reading your own season</h2>
+        <p style={lede}>
+          I run{" "}
+          <a href="https://theshoulderseason.co" target="_blank" rel="noopener" style={inlineLink}>The
+          Shoulder Season</a>, a free public data source for the business of tourism. No
+          signup and nothing to buy. If it helps you judge the season in front of you, use it.
+        </p>
+        <ul style={{ ...lede, paddingLeft: 20, marginBottom: 0 }}>
+          <li style={{ marginBottom: 10 }}>
+            <a href="https://theshoulderseason.co/data/dashboard" target="_blank" rel="noopener" style={inlineLink}>
+              The 27-indicator dashboard ↗
+            </a>{" "}
+            and the{" "}
+            <a href="https://theshoulderseason.co/data/conditions" target="_blank" rel="noopener" style={inlineLink}>
+              Seasonal Business Conditions Index ↗
+            </a>, for whether conditions are running with you or against you.
+          </li>
+          <li style={{ marginBottom: 10 }}>
+            <a href="https://theshoulderseason.co/tools" target="_blank" rel="noopener" style={inlineLink}>
+              Nine free owner calculators ↗
+            </a>, including off-season runway, seasonal cash forecast, line of credit,
+            break-even, and shoulder-season pricing.
+          </li>
+          <li>
+            <a href="https://theshoulderseason.co/data/market-finder" target="_blank" rel="noopener" style={inlineLink}>
+              The county market finder ↗
+            </a>, to read the market you actually operate in.
+          </li>
+        </ul>
+      </Section>
+
       {/* ═══ 8. WHO YOU'LL WORK WITH ═══ */}
       <Section style={{ borderTop: `1px solid ${C.border}` }}>
         <h2 style={h2}>Who you'll work with</h2>

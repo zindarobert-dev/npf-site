@@ -26,6 +26,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.threeseeds.io/case-studies/multi-location-forecasting</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.threeseeds.io/case-studies/trip-economics-tracker</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.threeseeds.io/case-studies/shoulder-season-data-engine</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.threeseeds.io/case-studies/finance-command-system</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

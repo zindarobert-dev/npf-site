@@ -14,7 +14,7 @@ export const SITE = {
 
 const DEFAULT_TITLE = "Cash Flow Forecasting & Part Time CFO | Three Seeds";
 const DEFAULT_DESC =
-  "Cash flow services and tax for businesses where money goes out long before it comes back in. Part Time CFO, controller, bookkeeping. Nationwide, fully remote.";
+  "Cash flow, tax, and custom AI tools for businesses where money goes out long before it comes back in. From $1,100 a month, no contracts. Nationwide and remote.";
 
 export const PAGES = {
   "/": {
@@ -42,6 +42,21 @@ export const PAGES = {
     title: "Case Studies | Three Seeds Part Time CFO",
     description:
       "How we rebuilt a drifted $10M fixed-asset register and automated revenue recognition for a subscription platform, plus the industries we serve.",
+  },
+  "/case-studies/multi-location-forecasting": {
+    title: "Multi-Location Forecasting App | Three Seeds Case Study",
+    description:
+      "A watersports operator's locations were buried in one set of books. We built a forecasting app joining QuickBooks to future bookings, split by location.",
+  },
+  "/case-studies/trip-economics-tracker": {
+    title: "Trip Economics Tracker for a Travel Operator | Three Seeds",
+    description:
+      "A group travel operator needed per-trip economics to judge a hire. We built a trip tracker fed by their booking platform and tied to cash and the P&L.",
+  },
+  "/case-studies/shoulder-season-data-engine": {
+    title: "Building a Public Tourism Data Engine With AI | Three Seeds",
+    description:
+      "The Shoulder Season: a conditions index, a 27-indicator dashboard, a county market finder, and nine free calculators, built and run with AI by one person.",
   },
   "/case-studies/finance-command-system": {
     title: "Finance Command System for a Subscription Platform",

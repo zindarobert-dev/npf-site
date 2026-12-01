@@ -35,6 +35,34 @@ export default function Services() {
             features={["Capital structure & debt strategy", "Scenario modeling & forecasting", "Board & lender reporting", "M&A and exit readiness"]} />
         </div>
 
+        {/* Starting price. Sits against the tiers deliberately, and says out
+            loud that the one-time engagement below is not covered by it. */}
+        <div style={{
+          border: `1px solid ${C.accent}44`, background: C.accentDim,
+          borderRadius: 3, padding: "28px 32px", marginBottom: 20,
+          display: "flex", flexWrap: "wrap", alignItems: "baseline",
+          justifyContent: "space-between", gap: 16,
+        }}>
+          <div>
+            <div style={{
+              fontFamily: "'Inter', sans-serif", fontSize: "clamp(20px, 2.4vw, 26px)",
+              fontWeight: 700, color: C.dark, letterSpacing: "-0.01em", marginBottom: 6,
+            }}>
+              Monthly engagements start at $1,100.
+            </div>
+            <div style={{ fontFamily: "'Inter', sans-serif", fontSize: 15, color: C.gray, lineHeight: 1.6 }}>
+              No contracts. Month to month. Scoped after a free discovery call,
+              and you see the price before anything starts.
+            </div>
+          </div>
+          <div style={{
+            fontFamily: "'Inter', sans-serif", fontSize: 13, color: C.gray,
+            lineHeight: 1.6, maxWidth: 260,
+          }}>
+            The one-time Financial Discovery below is quoted separately.
+          </div>
+        </div>
+
         {/* Full-width one-time offer */}
         <div style={{
           background: C.bgCard, border: `1px solid ${C.border}`,
@@ -90,6 +118,73 @@ export default function Services() {
                 fontSize: 12, fontWeight: 700, letterSpacing: "0.12em",
                 textTransform: "uppercase", borderRadius: 2,
               }}>Start Discovery →</Link>
+            </div>
+          </div>
+        </div>
+      </Section>
+
+      {/* AI tools */}
+      <Section style={{ paddingTop: 0, paddingBottom: 60 }}>
+        <div style={{
+          background: C.bgCard, border: `1px solid ${C.border}`,
+          padding: "40px 40px", borderRadius: 3,
+        }}>
+          <div style={{
+            display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
+            gap: 40, alignItems: "start",
+          }}>
+            <div>
+              <span style={{
+                fontFamily: "'Inter', sans-serif", fontSize: 11, fontWeight: 600,
+                color: C.accent, textTransform: "uppercase", letterSpacing: "0.18em",
+                marginBottom: 16, display: "inline-block",
+              }}>Included or scoped as a project</span>
+              <h3 style={{
+                fontFamily: "'Inter', sans-serif", fontSize: 28, fontWeight: 700,
+                color: C.dark, margin: "0 0 16px 0", letterSpacing: "-0.01em",
+              }}>AI Tools &amp; Automation</h3>
+              <p style={{
+                fontFamily: "'Inter', sans-serif", fontSize: 15, color: C.gray,
+                lineHeight: 1.7, margin: "0 0 16px 0",
+              }}>
+                Most people get into this work because they like hosting guests, not
+                because they like reconciliations. I build the tools and automations that
+                take the busywork off your desk, so running the business costs you less of
+                your week.
+              </p>
+              <p style={{
+                fontFamily: "'Inter', sans-serif", fontSize: 15, color: C.gray,
+                lineHeight: 1.7, margin: 0,
+              }}>
+                This can ride along inside a monthly engagement or be scoped on its own as
+                a build. Either way it starts with the same question: what is eating your
+                time that should not be.
+              </p>
+            </div>
+
+            <div style={{ display: "flex", flexDirection: "column" }}>
+              <div style={{ display: "flex", flexDirection: "column", gap: 10, marginBottom: 28 }}>
+                {[
+                  "Custom forecasting apps and finance command centers",
+                  "Trip, booking, and location-level trackers",
+                  "Connected to what you already run, like QuickBooks and your booking platform",
+                  "Automated reporting and reconciliations",
+                  "Practical day-to-day AI, set up alongside you",
+                ].map((f, i) => (
+                  <div key={i} style={{ display: "flex", alignItems: "flex-start", gap: 10 }}>
+                    <span style={{ color: C.accent, fontSize: 14, marginTop: 2, flexShrink: 0 }}>→</span>
+                    <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 14, color: C.grayLight, lineHeight: 1.6 }}>{f}</span>
+                  </div>
+                ))}
+              </div>
+              <Link to="/case-studies" style={{
+                display: "inline-block", textAlign: "center", alignSelf: "flex-start",
+                background: "transparent", color: C.dark, textDecoration: "none",
+                border: `1px solid ${C.border}`,
+                padding: "14px 32px", fontFamily: "'Inter', sans-serif",
+                fontSize: 12, fontWeight: 700, letterSpacing: "0.12em",
+                textTransform: "uppercase", borderRadius: 2,
+              }}>See What I've Built →</Link>
             </div>
           </div>
         </div>

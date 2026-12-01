@@ -16,11 +16,17 @@ support, built on the client's own books.
 - [Tax services](https://www.threeseeds.io/tax-services): Business and owner tax returns, year-round tax planning, entity structure and owner compensation, estimated payments sized to uneven income, and sales and payroll tax filings. Explains the difference between tax preparation and tax planning, and includes a nine-question FAQ.
 - [Seasonal business tax guide](https://www.threeseeds.io/seasonal-businesses): The seasonal deep dive. Customer deposits and tax timing, sales tax on tours and rentals, seasonal worker classification, estimated taxes on uneven income, year-end equipment purchases, 1099-K reconciliation, and off-season runway. Includes a seasonal tax calendar and an eight-question FAQ.
 - [Cash flow services](https://www.threeseeds.io/services): The three service tiers, bookkeeping, controller, and Part Time CFO, plus a one-time Financial Discovery engagement.
-- [Case studies](https://www.threeseeds.io/case-studies): Two detailed engagements, a finance command system for a subscription platform and a rebuilt $10M+ fixed-asset register, plus the industries served: SaaS, wellness, agriculture, travel, oil and gas, and consumer lending.
+- [Case studies](https://www.threeseeds.io/case-studies): Five detailed engagements, including AI-built tools for tourism operators, a finance command system for a subscription platform, and a rebuilt $10M+ fixed-asset register. Also lists the industries served: SaaS, wellness, agriculture, travel, oil and gas, and consumer lending.
+- [Multi-location forecasting app](https://www.threeseeds.io/case-studies/multi-location-forecasting): A custom forecasting app for a watersports rental operator, joining QuickBooks reports to future-bookings data from the reservation system, broken out by location.
+- [Trip economics tracker](https://www.threeseeds.io/case-studies/trip-economics-tracker): A trip tracker for a group travel operator, fed by their booking platform and tied to a cash forecast and the P&L, showing booked versus expected guests and targets versus actuals.
+- [The Shoulder Season data engine](https://www.threeseeds.io/case-studies/shoulder-season-data-engine): How AI was used to build and run a free public tourism data platform: a conditions index, a 27-indicator dashboard, a monthly briefing, a county market finder, and nine owner calculators.
 - [About](https://www.threeseeds.io/about): Robert Zinda, the founder, and where the Three Seeds name comes from.
 - [Contact](https://www.threeseeds.io/contact): Free 30-minute discovery call. Month to month, no contracts.
 
 ## Notes
 
 - Service area is the entire United States. The practice is fully remote.
+- Monthly engagements start at $1,100. No contracts, month to month. The one-time Financial Discovery engagement is quoted separately.
+- Three Seeds also builds custom AI tools and automations for owners: forecasting apps, booking and trip trackers, and finance command centers connected to systems like QuickBooks and reservation platforms.
+- The Shoulder Season (https://theshoulderseason.co) is Three Seeds' free public data source for the business of tourism: a Seasonal Business Conditions Index, a 27-indicator dashboard, a monthly briefing, a county market finder, and nine free owner calculators.
 - Guidance published on this site is general information, not advice for a specific situation.
